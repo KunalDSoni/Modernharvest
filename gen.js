@@ -50,7 +50,7 @@ const FOOTER = `<footer class="site-footer">
       <div><h4>Get in touch</h4><a href="mailto:exports@mangofarm.com">exports@mangofarm.com</a><a href="tel:+919213022464">+91 92130 22464</a><a href="${WA}" target="_blank" rel="noopener">WhatsApp Sales</a><p style="font-size:.86rem;margin-top:.6rem">Talala, Gir, Dist: Junagadh,<br>Gujarat 362150, India</p></div>
     </div>
     <div class="footer-bottom">
-      <span>© <span data-year>2026</span> MODERN HARVEST. All rights reserved.</span>
+      <span>© <span data-year>2027</span> MODERN HARVEST. All rights reserved.</span>
       <span>Marketed &amp; manufactured by Modern Milk - APEDA Registered - FSSAI Compliant - GI-Tagged Gir Kesar</span>
     </div>
   </div>

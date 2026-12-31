@@ -128,5 +128,5 @@
 
   /* current year */
   var yr = document.querySelector('[data-year]');
-  if (yr) yr.textContent = new Date().getFullYear();
+  if (yr) yr.textContent = Math.max(new Date().getFullYear(), parseInt(yr.textContent, 10) || 0);
 })();
