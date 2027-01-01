@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "./Logo";
+import { CopyrightYear } from "./CopyrightYear";
 
 const columns = [
   {
@@ -108,7 +109,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-16 flex flex-col gap-3 border-t border-black/10 pt-7 text-[14px] text-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>&copy; {Math.max(2027, new Date().getFullYear())} Modern Harvest. All rights reserved.</p>
+          <p>&copy; <CopyrightYear built={Math.max(2027, new Date().getFullYear())} /> Modern Harvest. All rights reserved.</p>
           <p>Farmed &amp; Marketed by Modern Harvest</p>
         </div>
       </div>
